@@ -220,7 +220,7 @@ TrackMan 4 是 TrackMan 的旗舰级**室内外完整性能解决方案**——�
 |---|---|
 | 来源 | 2026-10-31 **阿祥**提供《Trackman 4介紹 CN》（约 25 页） |
 | 本重打版 | 团队库 Markdown，供「发大家」转发 |
-| 原 PDF | 约 8MB，**未提交 GitHub**（避免大文件）；本机 vault：`xiangzi-ai-vault/03-公司/店铺与商品/产品档案/TrackMan/原件/Trackman-4介绍-CN-2026-10-31-阿祥提供.pdf` |
+| 原 PDF | 约 8MB，**未提交 GitHub**（避免大文件）；本机 vault：`xiangzi-ai-vault/03-品牌产品库/产品档案/TrackMan/原件/Trackman-4介绍-CN-2026-10-31-阿祥提供.pdf` |
 | 整理说明 | 已去除扫描乱排与 OCR 残缺符号；硬件英文规格条按册面保留；价格为介绍册标价快照 |
 
 ---
