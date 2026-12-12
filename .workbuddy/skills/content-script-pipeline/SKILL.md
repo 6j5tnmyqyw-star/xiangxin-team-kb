@@ -1,6 +1,6 @@
 ---
 name: content-script-pipeline
-version: 1.0.0
+version: 1.1.0
 description: "祥书短视频文案流水线：①每天搜话题、定选题 ②AI 采访祥书、把文案写出来 ③整理归档。个人号和高尔夫公司号共用这一套流程。当祥书说『搞选题』『今天拍什么』『搜点话题』『采访我』『写条文案』『帮我把文案整理一下』『跑一下文案流程』时使用。"
 metadata:
   requires:
@@ -18,7 +18,7 @@ metadata:
 
 ## 一、开场：先确认拍哪个号
 
-祥书触发后，**第一句先问**：今天弄个人号还是公司号？（也可以两个都弄，那就先走完一个号的三段流程，再走另一个。）
+手动选题且看不出账号时，才问「今天弄个人号还是公司号？」。定时生成和补齐直接按第九节走，跳过询问和手动候选数量。
 
 确定后，读对应账号的 `00-工作流程.md` 和 `定位` 文档，把支柱配比记在心里：
 - **公司号**：A 行业内幕 60% / B 客户故事 30% / C 基础科普 10%
@@ -39,7 +39,13 @@ metadata:
    - 公司号：搜「高尔夫 装备 行业」「Bushnell / Garmin 新品」「高尔夫 新手 避坑」等，找能用「老板视角」切入的角度
    - 个人号：搜跟「老板/创业」「中年生活」「AI 应用」交叉的热点，但**只找引子，不做信息搬运**
 
-> 如果待开发库里录音来源的条目不少于 5 条，可以**完全不跑 WebSearch**——纯真实素材出选题，质量更高。
+> 仅手动选题时，录音来源的条目不少于 5 条可以不搜热点。每日候选沿用第九节的来源配比。
+
+### 筛题时先读懂原意
+
+手动和定时都先按 `topic_calibration.md` 的「从素材到选题」筛一遍。回看原话前后，分清祥书想谈的事、举的例子和他自己做过的选择。把例子换掉，如果原问题依然成立，标题和开头就要让没经历这个例子的人也听得懂。原本只谈某个具体选择的，保持具体。
+
+例如祥书说 AI 越来越多地参与工作和生活，接着举了写短视频文案的例子。题目可以是「AI 帮我干活，怎么成了我听它的？」。拍的时候再讲改稿经历。写成「怎么用 AI 写短视频文案」就漏掉了他真正想谈的关系。
 
 ### 2.2 产出候选，让祥书挑
 
@@ -63,7 +69,7 @@ metadata:
 
 ### 3.1 采访规则
 
-针对选中的选题，对祥书做结构化采访：
+针对选中的选题，先看「拍摄边界」里有没有待核的问题。先问最能改变判断的那一个，别把推荐时的推测当成祥书已经说过的话。祥书纠正方向后，以他的新说法为准。
 
 - **一次只问一个问题**，等他答完再问下一个，不要一口气抛一堆
 - **往具体里挖**：要具体场景、具体对话、具体数字、具体的人（隐去身份）。
@@ -125,8 +131,7 @@ metadata:
 
 ## 七、调度建议
 
-- **公司号**：已配每日定时（见第九节），早上自动跑第一段、推飞书。
-- **个人号**：暂手动触发。第二、三段（采访、整理）必须祥书本人参与，**不能无人值守**。
+- 两号每天自动出候选（见第九节）。采访和整理必须祥书本人参与。
 
 ## 八、文件位置
 
@@ -134,12 +139,12 @@ metadata:
 |---|---|---|
 | 工作流程 | `04-内容创作/公司号/00-工作流程.md` | `04-内容创作/个人号-邹祥书/00-工作流程.md` |
 | 选题库 | `04-内容创作/公司号/01-选题库/` | `04-内容创作/个人号-邹祥书/01-选题库/` |
-| 每日候选暂存 | `04-内容创作/公司号/01-选题库/_每日候选/` | （暂无） |
+| 每日候选暂存 | `04-内容创作/公司号/01-选题库/_每日候选/` | `04-内容创作/个人号-邹祥书/01-选题库/_每日候选/` |
 | 脚本 | `04-内容创作/公司号/02-脚本/` | `04-内容创作/个人号-邹祥书/02-脚本/` |
 | 本 skill | `07-AI协作/skills/content-script-pipeline/`（仅 SKILL.md） | 同 |
-| 定时 sh | `~/.claude/scripts/content-script-pipeline/daily-golf.sh` | `~/.claude/scripts/content-script-pipeline/daily-personal.sh` |
+| 定时 sh | `~/.codex/xiangshu-runtime/scripts/content-script-pipeline/daily-golf.sh` | `~/.codex/xiangshu-runtime/scripts/content-script-pipeline/daily-personal.sh` |
 | launchd plist | `~/Library/LaunchAgents/com.xiangshu.content-daily-golf.plist` | `~/Library/LaunchAgents/com.xiangshu.content-daily-personal.plist` |
-| 日志 | `~/.claude/logs/content-daily-golf.log` | `~/.claude/logs/content-daily-personal.log` |
+| 日志 | `~/.codex/xiangshu-runtime/logs/content-daily-golf.log` | `~/.codex/xiangshu-runtime/logs/content-daily-personal.log` |
 
 ## 九、每日定时模式（公司号 + 个人号 · 合并精简版）
 
@@ -154,7 +159,7 @@ metadata:
 | `com.xiangshu.morning-briefing` | 每天 07:00 | 整合拍板/发货/妙记/两号选题成一条早报 | `~/.codex/xiangshu-runtime/scripts/morning-briefing/run.sh` |
 | `com.xiangshu.daily-topic-push` | 每天 08:05 | 读取当日 `_每日候选/`（缺失则调上面两脚本补齐），推交互勾选卡到「飞飞·并行话题区」 | `~/.codex/xiangshu-runtime/scripts/daily-topic-push/run.sh` |
 
-> ⚠️ **脚本必须放纯英文路径**（`~/.claude/scripts/`），**不能**放 vault 里。中文 iCloud 路径在 launchd 下会 UTF-8 乱码导致 `can't open input file`（已踩过坑：日志里看到 `祥�\M--\M-^P AI` 就是这个）。
+> 当前加载的两个脚本在 `~/.codex/xiangshu-runtime/scripts/`。核对入口用 `launchctl print` 的 program 字段，保留旧目录。
 
 plist 文件已直接放在 `~/Library/LaunchAgents/`（不再走"从 vault 拷过去"流程）：
 - `com.xiangshu.content-daily-golf.plist`
@@ -171,15 +176,20 @@ launchctl load   ~/Library/LaunchAgents/com.xiangshu.content-daily-golf.plist
 launchctl start com.xiangshu.content-daily-golf
 launchctl start com.xiangshu.content-daily-personal
 # 看日志
-tail -f ~/.claude/logs/content-daily-golf.log
-tail -f ~/.claude/logs/content-daily-personal.log
+tail -f ~/.codex/xiangshu-runtime/logs/content-daily-golf.log
+tail -f ~/.codex/xiangshu-runtime/logs/content-daily-personal.log
 ```
 
 ### 定时模式做什么
+
+生成、续更和补齐均按第二节筛题。先看当天文件和正在执行的任务。候选已齐就复用，仍按调用方要求处理内参和早报状态。续更任务按其静默跳过约定执行。有其他任务在写则不并发覆盖。只补缺项，保留已有选择。
+
 1. 两个账号各自只出 **3 条精选候选**（格式严格为 `### [A]`、`### [B]`、`### [C]`，顺序固定）：
    - **公司号**：1–2 条能拍成老板视角短视频的高尔夫新闻（只包装成选题放进这 3 条里，不单开纯新闻块）+ 1–2 条近期录音/脱敏工作真料
    - **个人号**：1–2 条外部热点引子（AI/效率/经济争议，只做引子不做教程）+ 1–2 条本人录音/生活切片，按 [[选题方法]] 第七节过 S/A 档位与 5–15 秒留存关
 2. **写当天候选文件** `04-内容创作/{公司号|个人号-邹祥书}/01-选题库/_每日候选/YYYY-MM-DD.md`
+   - 沿用脚本的字段和顺序，每个字段单独一行。标题不超过 20 字，钩子不超过 30 字。按校准文件把判断写到卡片看得见的地方。
+   - 写完只看「标题、钩子、利他」三行。听得出在替谁想哪件事吗？从这里能听出祥书的取舍吗？再对照来源，删去无依据的动机、因果和代拟经历。方向不对先换题，别靠加重语气补救。
 3. **创建详细飞书文档**『YYYY-MM-DD {账号}选题内参』并写入 07:00 早报 state 文件
 4. **08:05 推交互勾选卡**：`daily-topic-push` 读取当天两份 `_每日候选/`，用 `lark-push-xiangshu` 发交互表单卡到「飞飞·并行话题区」（`oc_e6d3292bda38eb0dc302d84c5b9dfd9b`），支持祥书多选编号提交或直接在该话题回复编号。
 
