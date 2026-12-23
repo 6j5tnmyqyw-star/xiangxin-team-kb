@@ -4,6 +4,7 @@
 
 | 日期 | 版本 | 变更 | 贡献人 |
 |---|---|---|---|
+| 2026-12-24 | v1.35 | **技能自动同步(1项)**：lark-task-create | 阿祥 / AI |
 | 2026-12-23 | v1.34 | **技能自动同步(1项)**：xiangxin-supplier-finder | 阿祥 / AI |
 | 2026-12-20 | v1.33 | **技能自动同步(1项)**：humanizer-xiangshu | 阿祥 / AI |
 | 2026-12-13 | v1.32 | **技能自动同步(2项)**：content-script-pipeline、humanizer-xiangshu | 阿祥 / AI |
