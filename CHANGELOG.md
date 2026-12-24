@@ -4,6 +4,7 @@
 
 | 日期 | 版本 | 变更 | 贡献人 |
 |---|---|---|---|
+| 2026-12-25 | v1.36 | **技能自动同步(5项)**：lingchen-sales-coach、xiangxin-sales-message-radar、xiangshu-write-flow、humanizer-xiangshu、xiangxin-yingke-kefu(SKILL.md)；**相关资料同步(7份)**：100-销冠话术库-凌晨、凌晨销售实战话术手册、2026-05-销售技能库-可复用话术技能集、真实客户高频问答库-倍视能天猫、AI客服话术指南-v1、未成交顾客再跟进话术库-v1、客服快捷回复-倍视能-v1 | 阿祥 / AI |
 | 2026-12-24 | v1.35 | **技能自动同步(1项)**：lark-task-create | 阿祥 / AI |
 | 2026-12-23 | v1.34 | **技能自动同步(1项)**：xiangxin-supplier-finder | 阿祥 / AI |
 | 2026-12-20 | v1.33 | **技能自动同步(1项)**：humanizer-xiangshu | 阿祥 / AI |
