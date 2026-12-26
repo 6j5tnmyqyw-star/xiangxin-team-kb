@@ -1,0 +1,4 @@
+interface:
+  display_name: "95028 球包展开图贴图"
+  short_description: "把三张图贴到 95028 白底展开图，检查露边和配件"
+  default_prompt: "使用 $golfbag-95028-wrap 把这三张素材贴上 95028 白色展开图，交付整张 PNG 和审阅 PDF。"
