@@ -108,7 +108,7 @@ metadata:
 
 ```bash
 # 检查一条准备发客户的草稿（可加 --platform 抖音 / 天猫 / 微信）
-python3 "<技能目录>/scripts/lint_reply.py" --platform 微信 --text "大哥 S72你要定的话 我给你算6280"
+python3 "<技能目录>/scripts/lint_reply.py" --platform 微信 --text "大哥 S72你要定的话 我帮您核一下当期价格"
 
 # 全面自检技能包本身（违禁词 / AI腔 / 隐私泄露 / 离职人员残留）
 python3 "<技能目录>/scripts/lint_reply.py" --audit-skill "<技能目录>"
