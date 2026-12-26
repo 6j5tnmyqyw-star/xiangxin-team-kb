@@ -3,5 +3,8 @@
 .obsidian/cache
 # 个人笔记区：放这里的东西不会被同步覆盖、也不会上传到公司库
 _我的笔记/
+# 同事端本地同步配置与日志（不提交到远端）
+.sync_profile.json
+.sync_logs/
 __pycache__/
 *.pyc

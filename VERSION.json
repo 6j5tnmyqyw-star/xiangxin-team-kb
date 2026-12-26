@@ -1,0 +1,14 @@
+{
+  "schema": "xiangxin-team-kb-version/v1",
+  "version": "v1.43",
+  "release_date": "2026-12-26",
+  "updated_at": "2026-12-26 11:24:21",
+  "git_branch": "main",
+  "git_commit": "bc2324d",
+  "content_fingerprint": "1e70610d8aa94ed5",
+  "file_count": 2870,
+  "contributor": "阿祥 / AI",
+  "summary": "上线全员知识库自动同步与版本对齐回执体系：① 库根新增机器可读版本基准 `VERSION.json`（版本号 + 内容指纹 + Commit，打通 GitHub 与飞书云盘同口径对齐）与自动 Git Tag 发版；② 新增跨平台（Windows/macOS）同事端一键自动同步与定时安装脚本 `scripts/sync_team_kb/`（每天 09:05/14:05 自动拉取，拉完自动将本机版本号与流水日志回传至飞书「📦 团队知识库 ·",
+  "github_repo": "6j5tnmyqyw-star/xiangxin-team-kb",
+  "feishu_mirror_folder": "H6r9fnWASlUgFXdju68csErLnXc"
+}
