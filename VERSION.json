@@ -1,14 +1,14 @@
 {
   "schema": "xiangxin-team-kb-version/v1",
-  "version": "v1.44",
-  "release_date": "2026-12-26",
-  "updated_at": "2026-12-26 11:39:52",
+  "version": "v1.45",
+  "release_date": "2026-12-27",
+  "updated_at": "2026-12-27 03:28:01",
   "git_branch": "main",
-  "git_commit": "80eabed",
-  "content_fingerprint": "3e640e1d0f31601b",
+  "git_commit": "8146ab6",
+  "content_fingerprint": "2da8eb73cd6a79b6",
   "file_count": 2879,
-  "contributor": "荔枝 / 珊珊 / 阿祥",
-  "summary": "首批同事回传合入总库（技能 + 2 项产品实测排雷）：① 合入运营技能 `.workbuddy/skills/golfbag-95028-wrap/`（95028 球包展开图三图套图与审阅 PDF 生成）；② 更正 HELIX `H0093` 旅行外套产品档案，明确万向轮底座仅适配航空托运包/硬壳包、不支持支架包并附统一客服口径；③ 补充 Bushnell `PRO XM` 与原装收纳包档案，明确倍视能翻毛皮收纳包不适配 PRO XM、",
+  "contributor": "阿祥 / AI",
+  "summary": "技能自动同步(6项)：lingchen-sales-coach、xiangxin-sales-message-radar、lark-xiangxin-yunying-task、xiangxin-doc-task-sync、xiangxin-shitu-teaching、humanizer-xiangshu；相关资料同步(7份)：规则:06-销售客服规则、规则:08-运营组规则、100-销冠话术库-凌晨、凌晨销售实战话术手册、2026-0",
   "github_repo": "6j5tnmyqyw-star/xiangxin-team-kb",
   "feishu_mirror_folder": "H6r9fnWASlUgFXdju68csErLnXc"
 }

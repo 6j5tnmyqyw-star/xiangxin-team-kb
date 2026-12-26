@@ -43,13 +43,12 @@ metadata:
 |---|---|---|
 | 荔枝 | 何小琴 | `ou_14bf1279a6115f36cf5e98746e138f8a` |
 | 娜娜 | 王娜 | `ou_f4d78367e15db6628b2a5ff71218bfc7` |
-| 洪洪/红红 | 洪丽华 | `ou_655d3dd4590eb9baa9415596bba31ce3` |
 | 嘉欣 | 于嘉欣 | `ou_ab49258dc68e351d1bf1cbdf24b0c622` |
 | 老孙 | 孙庆弘 | `ou_047bb1745d4d61c3430023d8eb545e5c` |
 | 鹤子 | 徐鹤 | `ou_f972473873fc9088193de4ed88eabfed` |
 | 祥书本人 | 邹祥书 | `ou_ed1dba4721b4aae7f7f0a96ebf37b63c` |
 
-> 点到运营之外的人，现查 `lark-cli contact +search-user` 确认（荔枝/洪洪有双账号，选**跨租户 + 部门=祥书（河北）国际贸易**那条）。
+> 点到运营之外的人，现查 `lark-cli contact +search-user` 确认（荔枝有双账号，选**跨租户 + 部门=祥书（河北）国际贸易**那条）。
 
 ## 流程
 

@@ -1,7 +1,7 @@
 ---
 name: lark-xiangxin-yunying-task
 version: 1.1.0
-description: "祥新公司专用：给运营组（何小琴/王娜/洪丽华/于嘉欣/孙庆弘）批量派发飞书任务。当祥书说『给运营/给所有运营发个任务』『让运营调价/下架/上架/拍摄/整理 ...』『派任务给运营组』『让大家把 X 调价到 Y』时使用。自动会签所有 5 个运营 + 自动挂【祥新任务】清单。"
+description: "祥新公司专用：给运营组（何小琴/王娜/于嘉欣/孙庆弘）批量派发飞书任务。当祥书说『给运营/给所有运营发个任务』『让运营调价/下架/上架/拍摄/整理 ...』『派任务给运营组』『让大家把 X 调价到 Y』时使用。自动会签运营组 + 自动挂【祥新任务】清单。"
 metadata:
   requires:
     bins: ["lark-cli"]
@@ -18,7 +18,7 @@ metadata:
 - 商品下架 / 上架
 - 整理货品 / 拍摄 / 入库
 - 朋友圈内容、清仓任务
-- 其它需要 5 个运营都执行一次的工作
+- 其它需要运营组全员都执行一次的工作
 
 不适用：只发给一个具体人（直接用 lark-task）；视频/直播单人任务；跨部门任务。
 
@@ -28,7 +28,6 @@ metadata:
 |------|---------|
 | 何小琴（荔枝） | `ou_14bf1279a6115f36cf5e98746e138f8a` |
 | 王娜（娜娜） | `ou_f4d78367e15db6628b2a5ff71218bfc7` |
-| 洪丽华（洪洪） | `ou_655d3dd4590eb9baa9415596bba31ce3` |
 | 于嘉欣（嘉欣） | `ou_ab49258dc68e351d1bf1cbdf24b0c622` |
 | 孙庆弘（内容运营） | `ou_047bb1745d4d61c3430023d8eb545e5c` |
 
@@ -116,7 +115,7 @@ lark-cli task +create \
 
 **记下返回的 `data.guid`**，下两步要用。
 
-### Step 2：批量加上其他 4 个 assignee
+### Step 2：批量加上其他 3 个 assignee
 
 ```bash
 lark-cli task members add \
@@ -124,7 +123,6 @@ lark-cli task members add \
   --params '{"task_guid":"<Step1 返回的 guid>"}' \
   --data '{"members":[
     {"id":"ou_f4d78367e15db6628b2a5ff71218bfc7","role":"assignee","type":"user"},
-    {"id":"ou_655d3dd4590eb9baa9415596bba31ce3","role":"assignee","type":"user"},
     {"id":"ou_ab49258dc68e351d1bf1cbdf24b0c622","role":"assignee","type":"user"},
     {"id":"ou_047bb1745d4d61c3430023d8eb545e5c","role":"assignee","type":"user"}
   ]}'
