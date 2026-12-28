@@ -1,14 +1,14 @@
 {
   "schema": "xiangxin-team-kb-version/v1",
-  "version": "v1.45",
-  "release_date": "2026-12-27",
-  "updated_at": "2026-12-27 03:28:01",
+  "version": "v1.46",
+  "release_date": "2026-12-29",
+  "updated_at": "2026-12-29 03:28:02",
   "git_branch": "main",
-  "git_commit": "8146ab6",
-  "content_fingerprint": "2da8eb73cd6a79b6",
+  "git_commit": "3ddc212",
+  "content_fingerprint": "26be0c2f2ec71b99",
   "file_count": 2879,
   "contributor": "阿祥 / AI",
-  "summary": "技能自动同步(6项)：lingchen-sales-coach、xiangxin-sales-message-radar、lark-xiangxin-yunying-task、xiangxin-doc-task-sync、xiangxin-shitu-teaching、humanizer-xiangshu；相关资料同步(7份)：规则:06-销售客服规则、规则:08-运营组规则、100-销冠话术库-凌晨、凌晨销售实战话术手册、2026-0",
+  "summary": "技能自动同步(1项)：lingchen-sales-coach；相关资料同步(5份)：规则:06-销售客服规则、100-销冠话术库-凌晨、凌晨销售实战话术手册、2026-05-销售技能库-可复用话术技能集、2026-11-14-六条口径定稿",
   "github_repo": "6j5tnmyqyw-star/xiangxin-team-kb",
   "feishu_mirror_folder": "H6r9fnWASlUgFXdju68csErLnXc"
 }
